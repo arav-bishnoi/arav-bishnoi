@@ -5,7 +5,7 @@
   <img src="./assets/header.svg" width="100%" alt="Arav Bishnoi — Computer Science Undergraduate | Machine Learning &amp; AI. Mathematics · Intelligence · Engineering">
 </picture>
 
-[Portfolio](https://arav-bishnoi.github.io/) · [Résumé](https://arav-bishnoi.github.io/resume/) · [Project reports](https://arav-bishnoi.github.io/projects/) · [Kaggle](https://www.kaggle.com/aravbishnoi)
+[Portfolio](https://arav-bishnoi.github.io/) · [Résumé](https://arav-bishnoi.github.io/resume/) · [Project reports](https://arav-bishnoi.github.io/projects/) · [LinkedIn](https://www.linkedin.com/in/arav-bishnoi-5692b930a/) · [Kaggle](https://www.kaggle.com/aravbishnoi)
 
 ## About Me
 
@@ -47,3 +47,5 @@ I analysed 6,000 ride requests across five Indian cities. Among completed trips,
 ## Contact
 
 I’m open to internships, freelance work and open-source collaborations. Reach me at [aravbishnoi.work@gmail.com](mailto:aravbishnoi.work@gmail.com).
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-181818?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arav-bishnoi-5692b930a/)
